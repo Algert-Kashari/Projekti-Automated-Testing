@@ -1,0 +1,14 @@
+com\miniproject\pages\MyAccountPage.class
+com\miniproject\utils\ExtentManager.class
+com\miniproject\listeners\TestListener.class
+com\miniproject\pages\CategoryPage.class
+com\miniproject\base\BasePage.class
+com\miniproject\pages\RegisterPage.class
+com\miniproject\base\BaseTest.class
+com\miniproject\pages\WishlistPage.class
+com\miniproject\utils\ConfigurationReader.class
+com\miniproject\base\DriverFactory.class
+com\miniproject\pages\HomePage.class
+com\miniproject\pages\LoginPage.class
+com\miniproject\tests\EcommerceFlowTest.class
+com\miniproject\pages\ShoppingCartPage.class
